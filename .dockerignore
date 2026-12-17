@@ -1,0 +1,15 @@
+.git
+.gitignore
+.github
+.env
+.env.txt
+*.db
+*.db-shm
+*.db-wal
+chroma_data/
+__pycache__/
+.pytest_cache/
+agent开发学习记录.txt
+AGENTS.md
+my1.py
+.vscode/

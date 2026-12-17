@@ -1,0 +1,16 @@
+services:
+  campus-agent-gateway:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: campus-multi-agent
+    env_file:
+      - .env
+    environment:
+      - HOST=0.0.0.0
+      - PORT=8000
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./chroma_data:/app/chroma_data
+    restart: unless-stopped
